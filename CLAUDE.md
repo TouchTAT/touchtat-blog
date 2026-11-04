@@ -35,3 +35,5 @@ Vercel 使用仓库 vercel.json 中固定版本的安装与构建命令，输出
 官方托管后台读取根 .pages.yml，入口 https://app.pagescms.org/TouchTAT/touchtat-blog/main 。配置管理文章、碎碎念、相册、友链和两个页面正文；uploads、albums、profile 为独立媒体库。settings.content.merge 必须保持 true，避免丢弃旧字段；相册照片必须保留 thumbnail。
 
 后台可能写出带引号的日期字符串，文章、动态、友链日期 schema 必须兼容字符串与 Date；updated、added 为空字符串时视为未填。文章和相册支持草稿，动态保存即发布。操作说明见 docs/pages-cms.md。
+
+碎碎念日历的本月与今日必须从浏览器当前日期计算，不能序列化为构建日期；每分钟及页面重新可见时检查跨天，浏览历史月份时不自动跳转。回归检查：node --test tests/moments-calendar.test.cjs。

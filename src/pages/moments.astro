@@ -125,11 +125,9 @@ const tagStats = (() => {
 		.sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "zh-CN"));
 })();
 
-const now = new Date();
 const filterMeta = {
 	countByDate,
 	countByMonth,
-	currentMonth: `${now.getFullYear()}-${pad(now.getMonth() + 1)}`,
 };
 ---
 
@@ -522,9 +520,15 @@ const filterMeta = {
   <!-- 左栏筛选：搜索 / 日历 / 标签（纯前端，筛选激活时接管懒加载） -->
   <script is:inline define:vars={{ filterMeta }}>
   (function () {
+    if (window.__momentsCalendarCleanup) window.__momentsCalendarCleanup();
+    var lifecycle = new AbortController();
     var META = filterMeta;
+    function currentMonth() {
+      var now = new Date();
+      return now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0");
+    }
     var state = { q: "", tag: "", date: "", month: "" };
-    var calCursor = META.currentMonth;
+    var calCursor = currentMonth();
     var searchTimer = null;
 
     function items() {
@@ -685,7 +689,7 @@ const filterMeta = {
     var calToday = document.querySelector("[data-moments-cal-today]");
     if (calPrev) calPrev.addEventListener("click", function () { calCursor = shiftMonth(calCursor, -1); renderCalendar(); });
     if (calNext) calNext.addEventListener("click", function () { calCursor = shiftMonth(calCursor, 1); renderCalendar(); });
-    if (calToday) calToday.addEventListener("click", function () { calCursor = META.currentMonth; renderCalendar(); });
+    if (calToday) calToday.addEventListener("click", function () { calCursor = currentMonth(); renderCalendar(); });
     if (calTitle) {
       calTitle.addEventListener("click", function () {
         /* 点月份标题 → 筛整月（再点一次取消） */
@@ -720,7 +724,7 @@ const filterMeta = {
       if (searchInput) searchInput.value = "";
       syncSearchClear();
       syncTagActive();
-      calCursor = META.currentMonth;
+      calCursor = currentMonth();
       renderCalendar();
       apply();
     }
@@ -731,7 +735,7 @@ const filterMeta = {
     /* ---------- 初始化（Swup 导航后回到默认视图）---------- */
     function init() {
       state = { q: "", tag: "", date: "", month: "" };
-      calCursor = META.currentMonth;
+      calCursor = currentMonth();
       if (searchInput) searchInput.value = "";
       syncSearchClear();
       syncTagActive();
@@ -746,9 +750,28 @@ const filterMeta = {
       var pinned = document.getElementById("pinned-block");
       if (pinned) pinned.style.display = "";
     }
+    var lastMonth = currentMonth();
+    var lastDay = new Date().toDateString();
+    function refreshDate() {
+      if (document.hidden) return;
+      var day = new Date().toDateString();
+      if (day === lastDay) return;
+      var month = currentMonth();
+      if (calCursor === lastMonth && !state.date && !state.month) calCursor = month;
+      lastMonth = month;
+      lastDay = day;
+      renderCalendar();
+    }
+    var dateTimer = setInterval(refreshDate, 60000);
+    window.__momentsCalendarCleanup = function () {
+      clearInterval(dateTimer);
+      clearTimeout(searchTimer);
+      lifecycle.abort();
+    };
     init();
-    document.addEventListener("swup:content:replaced", init);
-    document.addEventListener("astro:page-load", init);
+    document.addEventListener("visibilitychange", refreshDate, { signal: lifecycle.signal });
+    document.addEventListener("swup:content:replaced", init, { signal: lifecycle.signal });
+    document.addEventListener("astro:page-load", init, { signal: lifecycle.signal });
   })();
   </script>
 
