@@ -1,0 +1,261 @@
+{
+  "title": "云南",
+  "subtitle": "山水、古城与旅途中的光影。",
+  "date": "2026-11-29",
+  "location": "云南",
+  "tags": [
+    "云南",
+    "旅行",
+    "摄影"
+  ],
+  "draft": false,
+  "cover": "/images/albums/yunnan/01.webp",
+  "photos": [
+    {
+      "src": "/images/albums/yunnan/01.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/01.webp",
+      "alt": "云南摄影作品 01",
+      "caption": "云南 · 01"
+    },
+    {
+      "src": "/images/albums/yunnan/02.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/02.webp",
+      "alt": "云南摄影作品 02",
+      "caption": "云南 · 02"
+    },
+    {
+      "src": "/images/albums/yunnan/03.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/03.webp",
+      "alt": "云南摄影作品 03",
+      "caption": "云南 · 03"
+    },
+    {
+      "src": "/images/albums/yunnan/04.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/04.webp",
+      "alt": "云南摄影作品 04",
+      "caption": "云南 · 04"
+    },
+    {
+      "src": "/images/albums/yunnan/05.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/05.webp",
+      "alt": "云南摄影作品 05",
+      "caption": "云南 · 05"
+    },
+    {
+      "src": "/images/albums/yunnan/06.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/06.webp",
+      "alt": "云南摄影作品 06",
+      "caption": "云南 · 06"
+    },
+    {
+      "src": "/images/albums/yunnan/07.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/07.webp",
+      "alt": "云南摄影作品 07",
+      "caption": "云南 · 07"
+    },
+    {
+      "src": "/images/albums/yunnan/08.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/08.webp",
+      "alt": "云南摄影作品 08",
+      "caption": "云南 · 08"
+    },
+    {
+      "src": "/images/albums/yunnan/09.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/09.webp",
+      "alt": "云南摄影作品 09",
+      "caption": "云南 · 09"
+    },
+    {
+      "src": "/images/albums/yunnan/10.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/10.webp",
+      "alt": "云南摄影作品 10",
+      "caption": "云南 · 10"
+    },
+    {
+      "src": "/images/albums/yunnan/11.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/11.webp",
+      "alt": "云南摄影作品 11",
+      "caption": "云南 · 11"
+    },
+    {
+      "src": "/images/albums/yunnan/12.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/12.webp",
+      "alt": "云南摄影作品 12",
+      "caption": "云南 · 12"
+    },
+    {
+      "src": "/images/albums/yunnan/13.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/13.webp",
+      "alt": "云南摄影作品 13",
+      "caption": "云南 · 13"
+    },
+    {
+      "src": "/images/albums/yunnan/14.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/14.webp",
+      "alt": "云南摄影作品 14",
+      "caption": "云南 · 14"
+    },
+    {
+      "src": "/images/albums/yunnan/15.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/15.webp",
+      "alt": "云南摄影作品 15",
+      "caption": "云南 · 15"
+    },
+    {
+      "src": "/images/albums/yunnan/16.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/16.webp",
+      "alt": "云南摄影作品 16",
+      "caption": "云南 · 16"
+    },
+    {
+      "src": "/images/albums/yunnan/17.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/17.webp",
+      "alt": "云南摄影作品 17",
+      "caption": "云南 · 17"
+    },
+    {
+      "src": "/images/albums/yunnan/18.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/18.webp",
+      "alt": "云南摄影作品 18",
+      "caption": "云南 · 18"
+    },
+    {
+      "src": "/images/albums/yunnan/19.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/19.webp",
+      "alt": "云南摄影作品 19",
+      "caption": "云南 · 19"
+    },
+    {
+      "src": "/images/albums/yunnan/20.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/20.webp",
+      "alt": "云南摄影作品 20",
+      "caption": "云南 · 20"
+    },
+    {
+      "src": "/images/albums/yunnan/21.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/21.webp",
+      "alt": "云南摄影作品 21",
+      "caption": "云南 · 21"
+    },
+    {
+      "src": "/images/albums/yunnan/22.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/22.webp",
+      "alt": "云南摄影作品 22",
+      "caption": "云南 · 22"
+    },
+    {
+      "src": "/images/albums/yunnan/23.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/23.webp",
+      "alt": "云南摄影作品 23",
+      "caption": "云南 · 23"
+    },
+    {
+      "src": "/images/albums/yunnan/24.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/24.webp",
+      "alt": "云南摄影作品 24",
+      "caption": "云南 · 24"
+    },
+    {
+      "src": "/images/albums/yunnan/25.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/25.webp",
+      "alt": "云南摄影作品 25",
+      "caption": "云南 · 25"
+    },
+    {
+      "src": "/images/albums/yunnan/26.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/26.webp",
+      "alt": "云南摄影作品 26",
+      "caption": "云南 · 26"
+    },
+    {
+      "src": "/images/albums/yunnan/27.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/27.webp",
+      "alt": "云南摄影作品 27",
+      "caption": "云南 · 27"
+    },
+    {
+      "src": "/images/albums/yunnan/28.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/28.webp",
+      "alt": "云南摄影作品 28",
+      "caption": "云南 · 28"
+    },
+    {
+      "src": "/images/albums/yunnan/29.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/29.webp",
+      "alt": "云南摄影作品 29",
+      "caption": "云南 · 29"
+    },
+    {
+      "src": "/images/albums/yunnan/30.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/30.webp",
+      "alt": "云南摄影作品 30",
+      "caption": "云南 · 30"
+    },
+    {
+      "src": "/images/albums/yunnan/31.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/31.webp",
+      "alt": "云南摄影作品 31",
+      "caption": "云南 · 31"
+    },
+    {
+      "src": "/images/albums/yunnan/32.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/32.webp",
+      "alt": "云南摄影作品 32",
+      "caption": "云南 · 32"
+    },
+    {
+      "src": "/images/albums/yunnan/33.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/33.webp",
+      "alt": "云南摄影作品 33",
+      "caption": "云南 · 33"
+    },
+    {
+      "src": "/images/albums/yunnan/34.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/34.webp",
+      "alt": "云南摄影作品 34",
+      "caption": "云南 · 34"
+    },
+    {
+      "src": "/images/albums/yunnan/35.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/35.webp",
+      "alt": "云南摄影作品 35",
+      "caption": "云南 · 35"
+    },
+    {
+      "src": "/images/albums/yunnan/36.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/36.webp",
+      "alt": "云南摄影作品 36",
+      "caption": "云南 · 36"
+    },
+    {
+      "src": "/images/albums/yunnan/37.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/37.webp",
+      "alt": "云南摄影作品 37",
+      "caption": "云南 · 37"
+    },
+    {
+      "src": "/images/albums/yunnan/38.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/38.webp",
+      "alt": "云南摄影作品 38",
+      "caption": "云南 · 38"
+    },
+    {
+      "src": "/images/albums/yunnan/39.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/39.webp",
+      "alt": "云南摄影作品 39",
+      "caption": "云南 · 39"
+    },
+    {
+      "src": "/images/albums/yunnan/40.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/40.webp",
+      "alt": "云南摄影作品 40",
+      "caption": "云南 · 40"
+    },
+    {
+      "src": "/images/albums/yunnan/41.webp",
+      "thumbnail": "/images/albums/yunnan/thumbnails/41.webp",
+      "alt": "云南摄影作品 41",
+      "caption": "云南 · 41"
+    }
+  ]
+}
