@@ -1,0 +1,123 @@
+{
+  "title": "海口",
+  "subtitle": "海风、夕阳与城市的光影。",
+  "date": "2026-11-29",
+  "location": "海南 · 海口",
+  "tags": [
+    "海口",
+    "旅行",
+    "摄影"
+  ],
+  "draft": false,
+  "cover": "/images/albums/haikou/01.webp",
+  "photos": [
+    {
+      "src": "/images/albums/haikou/01.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/01.webp",
+      "alt": "海口摄影作品 01",
+      "caption": "海口 · 01"
+    },
+    {
+      "src": "/images/albums/haikou/02.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/02.webp",
+      "alt": "海口摄影作品 02",
+      "caption": "海口 · 02"
+    },
+    {
+      "src": "/images/albums/haikou/03.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/03.webp",
+      "alt": "海口摄影作品 03",
+      "caption": "海口 · 03"
+    },
+    {
+      "src": "/images/albums/haikou/04.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/04.webp",
+      "alt": "海口摄影作品 04",
+      "caption": "海口 · 04"
+    },
+    {
+      "src": "/images/albums/haikou/05.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/05.webp",
+      "alt": "海口摄影作品 05",
+      "caption": "海口 · 05"
+    },
+    {
+      "src": "/images/albums/haikou/06.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/06.webp",
+      "alt": "海口摄影作品 06",
+      "caption": "海口 · 06"
+    },
+    {
+      "src": "/images/albums/haikou/07.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/07.webp",
+      "alt": "海口摄影作品 07",
+      "caption": "海口 · 07"
+    },
+    {
+      "src": "/images/albums/haikou/08.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/08.webp",
+      "alt": "海口摄影作品 08",
+      "caption": "海口 · 08"
+    },
+    {
+      "src": "/images/albums/haikou/09.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/09.webp",
+      "alt": "海口摄影作品 09",
+      "caption": "海口 · 09"
+    },
+    {
+      "src": "/images/albums/haikou/10.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/10.webp",
+      "alt": "海口摄影作品 10",
+      "caption": "海口 · 10"
+    },
+    {
+      "src": "/images/albums/haikou/11.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/11.webp",
+      "alt": "海口摄影作品 11",
+      "caption": "海口 · 11"
+    },
+    {
+      "src": "/images/albums/haikou/12.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/12.webp",
+      "alt": "海口摄影作品 12",
+      "caption": "海口 · 12"
+    },
+    {
+      "src": "/images/albums/haikou/13.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/13.webp",
+      "alt": "海口摄影作品 13",
+      "caption": "海口 · 13"
+    },
+    {
+      "src": "/images/albums/haikou/14.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/14.webp",
+      "alt": "海口摄影作品 14",
+      "caption": "海口 · 14"
+    },
+    {
+      "src": "/images/albums/haikou/15.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/15.webp",
+      "alt": "海口摄影作品 15",
+      "caption": "海口 · 15"
+    },
+    {
+      "src": "/images/albums/haikou/16.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/16.webp",
+      "alt": "海口摄影作品 16",
+      "caption": "海口 · 16"
+    },
+    {
+      "src": "/images/albums/haikou/17.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/17.webp",
+      "alt": "海口摄影作品 17",
+      "caption": "海口 · 17"
+    },
+    {
+      "src": "/images/albums/haikou/18.webp",
+      "thumbnail": "/images/albums/haikou/thumbnails/18.webp",
+      "alt": "海口摄影作品 18",
+      "caption": "海口 · 18"
+    }
+  ]
+}
