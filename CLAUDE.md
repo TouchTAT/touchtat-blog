@@ -8,7 +8,7 @@
 
 ## 内容与目录
 
-- src/content/文章：Markdown 文章，旧 hello-world 与 welcome 链接保持不变。
+- src/content/文章：Markdown 文章，hello-world 链接保持不变。
 - src/content/动态：碎碎念；src/content/页面：关于、友链介绍。
 - src/content/相册：JSON 相册元数据。photos 包含 src、thumbnail（可选）、alt、caption。
 - public/images/albums：本地图片，目前为南京摄影集。
