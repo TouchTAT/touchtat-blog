@@ -1,0 +1,87 @@
+{
+  "title": "深圳",
+  "subtitle": "海岸、城市与夜色里的光影。",
+  "date": "2026-11-30",
+  "location": "广东 · 深圳",
+  "tags": [
+    "深圳",
+    "旅行",
+    "摄影"
+  ],
+  "draft": false,
+  "cover": "/images/albums/shenzhen/06.webp",
+  "photos": [
+    {
+      "src": "/images/albums/shenzhen/01.webp",
+      "thumbnail": "/images/albums/shenzhen/thumbnails/01.webp",
+      "alt": "深圳摄影作品 01",
+      "caption": "深圳 · 01"
+    },
+    {
+      "src": "/images/albums/shenzhen/02.webp",
+      "thumbnail": "/images/albums/shenzhen/thumbnails/02.webp",
+      "alt": "深圳摄影作品 02",
+      "caption": "深圳 · 02"
+    },
+    {
+      "src": "/images/albums/shenzhen/03.webp",
+      "thumbnail": "/images/albums/shenzhen/thumbnails/03.webp",
+      "alt": "深圳摄影作品 03",
+      "caption": "深圳 · 03"
+    },
+    {
+      "src": "/images/albums/shenzhen/04.webp",
+      "thumbnail": "/images/albums/shenzhen/thumbnails/04.webp",
+      "alt": "深圳摄影作品 04",
+      "caption": "深圳 · 04"
+    },
+    {
+      "src": "/images/albums/shenzhen/05.webp",
+      "thumbnail": "/images/albums/shenzhen/thumbnails/05.webp",
+      "alt": "深圳摄影作品 05",
+      "caption": "深圳 · 05"
+    },
+    {
+      "src": "/images/albums/shenzhen/06.webp",
+      "thumbnail": "/images/albums/shenzhen/thumbnails/06.webp",
+      "alt": "深圳摄影作品 06",
+      "caption": "深圳 · 06"
+    },
+    {
+      "src": "/images/albums/shenzhen/07.webp",
+      "thumbnail": "/images/albums/shenzhen/thumbnails/07.webp",
+      "alt": "深圳摄影作品 07",
+      "caption": "深圳 · 07"
+    },
+    {
+      "src": "/images/albums/shenzhen/08.webp",
+      "thumbnail": "/images/albums/shenzhen/thumbnails/08.webp",
+      "alt": "深圳摄影作品 08",
+      "caption": "深圳 · 08"
+    },
+    {
+      "src": "/images/albums/shenzhen/09.webp",
+      "thumbnail": "/images/albums/shenzhen/thumbnails/09.webp",
+      "alt": "深圳摄影作品 09",
+      "caption": "深圳 · 09"
+    },
+    {
+      "src": "/images/albums/shenzhen/10.webp",
+      "thumbnail": "/images/albums/shenzhen/thumbnails/10.webp",
+      "alt": "深圳摄影作品 10",
+      "caption": "深圳 · 10"
+    },
+    {
+      "src": "/images/albums/shenzhen/11.webp",
+      "thumbnail": "/images/albums/shenzhen/thumbnails/11.webp",
+      "alt": "深圳摄影作品 11",
+      "caption": "深圳 · 11"
+    },
+    {
+      "src": "/images/albums/shenzhen/12.webp",
+      "thumbnail": "/images/albums/shenzhen/thumbnails/12.webp",
+      "alt": "深圳摄影作品 12",
+      "caption": "深圳 · 12"
+    }
+  ]
+}

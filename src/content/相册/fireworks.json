@@ -1,0 +1,91 @@
+{
+  "title": "烟花",
+  "subtitle": "夜空中稍纵即逝的光。",
+  "date": "2026-11-30",
+  "tags": [
+    "烟花",
+    "摄影"
+  ],
+  "draft": false,
+  "cover": "/images/albums/fireworks/02.webp",
+  "photos": [
+    {
+      "src": "/images/albums/fireworks/01.webp",
+      "thumbnail": "/images/albums/fireworks/thumbnails/01.webp",
+      "alt": "烟花摄影作品 01",
+      "caption": "烟花 · 01"
+    },
+    {
+      "src": "/images/albums/fireworks/02.webp",
+      "thumbnail": "/images/albums/fireworks/thumbnails/02.webp",
+      "alt": "烟花摄影作品 02",
+      "caption": "烟花 · 02"
+    },
+    {
+      "src": "/images/albums/fireworks/03.webp",
+      "thumbnail": "/images/albums/fireworks/thumbnails/03.webp",
+      "alt": "烟花摄影作品 03",
+      "caption": "烟花 · 03"
+    },
+    {
+      "src": "/images/albums/fireworks/04.webp",
+      "thumbnail": "/images/albums/fireworks/thumbnails/04.webp",
+      "alt": "烟花摄影作品 04",
+      "caption": "烟花 · 04"
+    },
+    {
+      "src": "/images/albums/fireworks/05.webp",
+      "thumbnail": "/images/albums/fireworks/thumbnails/05.webp",
+      "alt": "烟花摄影作品 05",
+      "caption": "烟花 · 05"
+    },
+    {
+      "src": "/images/albums/fireworks/06.webp",
+      "thumbnail": "/images/albums/fireworks/thumbnails/06.webp",
+      "alt": "烟花摄影作品 06",
+      "caption": "烟花 · 06"
+    },
+    {
+      "src": "/images/albums/fireworks/07.webp",
+      "thumbnail": "/images/albums/fireworks/thumbnails/07.webp",
+      "alt": "烟花摄影作品 07",
+      "caption": "烟花 · 07"
+    },
+    {
+      "src": "/images/albums/fireworks/08.webp",
+      "thumbnail": "/images/albums/fireworks/thumbnails/08.webp",
+      "alt": "烟花摄影作品 08",
+      "caption": "烟花 · 08"
+    },
+    {
+      "src": "/images/albums/fireworks/09.webp",
+      "thumbnail": "/images/albums/fireworks/thumbnails/09.webp",
+      "alt": "烟花摄影作品 09",
+      "caption": "烟花 · 09"
+    },
+    {
+      "src": "/images/albums/fireworks/10.webp",
+      "thumbnail": "/images/albums/fireworks/thumbnails/10.webp",
+      "alt": "烟花摄影作品 10",
+      "caption": "烟花 · 10"
+    },
+    {
+      "src": "/images/albums/fireworks/11.webp",
+      "thumbnail": "/images/albums/fireworks/thumbnails/11.webp",
+      "alt": "烟花摄影作品 11",
+      "caption": "烟花 · 11"
+    },
+    {
+      "src": "/images/albums/fireworks/12.webp",
+      "thumbnail": "/images/albums/fireworks/thumbnails/12.webp",
+      "alt": "烟花摄影作品 12",
+      "caption": "烟花 · 12"
+    },
+    {
+      "src": "/images/albums/fireworks/13.webp",
+      "thumbnail": "/images/albums/fireworks/thumbnails/13.webp",
+      "alt": "烟花摄影作品 13",
+      "caption": "烟花 · 13"
+    }
+  ]
+}
